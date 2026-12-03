@@ -1,0 +1,10 @@
+Place the supplied artwork sheet here as:
+
+    slot_symbols_sheet.png
+
+then run:
+
+    python tools/convert_sprites.py
+
+This writes assets/processed/*.png, assets/processed/preview_rgb565_x8.png
+and assets/rom/*_rgb565.mem (needed by Vivado).

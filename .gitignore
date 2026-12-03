@@ -1,0 +1,17 @@
+# GHDL build output and raw screenshots (PNG copies are kept)
+sim/*.cf
+sim/*.o
+sim/*.ppm
+sim/test_rom/
+sim/tb_*
+*.exe
+
+# Vivado
+vivado/
+.Xil/
+*.jou
+*.str
+vivado*.log
+
+# Python
+__pycache__/
